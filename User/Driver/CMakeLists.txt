@@ -1,0 +1,6 @@
+add_subdirectory(MCP2518)
+add_subdirectory(SPI_CAN)
+add_subdirectory(MW_SOCKET)
+add_subdirectory(Logger)
+add_subdirectory(Can_Manager)
+add_subdirectory(IMU)

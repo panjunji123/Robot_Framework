@@ -1,0 +1,5 @@
+Completion:
+  HeaderInsertion: Never
+Diagnostics:
+  Suppress:
+    - unused-includes

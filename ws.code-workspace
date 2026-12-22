@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "工作区",
+      "path": "."
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "llvm-vs-code-extensions.vscode-clangd",
+      "marus25.cortex-debug",
+      "ms-vscode.cmake-tools"
+    ]
+  },
+  "settings": {
+    "cmake.cmakePath": "${env:HXCTOOLS_CMAKE}",
+    "cmake.configureArgs": [
+        "-DCMAKE_MAKE_PROGRAM=${env:HXCTOOLS_NINJA}"
+    ],
+    "clangd.path": "${env:HXCTOOLS_CLANGD}",
+    "cortex-debug.armToolchainPath": "${env:HXCTOOLS_ARMGCC}",
+    "cortex-debug.openocdPath": "${env:HXCTOOLS_OPENOCD}"
+  }
+}

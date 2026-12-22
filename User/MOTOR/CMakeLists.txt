@@ -1,0 +1,5 @@
+add_subdirectory(DJIMotor)
+add_subdirectory(DMMotor)
+add_subdirectory(MTMotor)
+add_subdirectory(Motor_transport)
+add_subdirectory(VESC)

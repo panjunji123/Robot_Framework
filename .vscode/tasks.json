@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "OpenOCD Flash Target",
+            "command": "openocd",
+            "type": "shell",
+            "args": [
+                "-f","debuggers/daplink.cfg",
+                "-c","program build/BoardAH723_RTOS_Template.elf verify reset exit"
+            ],
+        },
+        {
+            "label": "Cmake build executable",
+            "type":"cmake",
+            "command": "build"
+        },
+        {
+            "label": "Build+Flash Target",
+            "dependsOrder": "sequence",
+            "dependsOn":[
+                "Cmake build executable",
+                "OpenOCD Flash Target"
+            ]
+        }
+    ]
+}
